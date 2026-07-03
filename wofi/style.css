@@ -1,0 +1,26 @@
+window {
+    background: rgba(0, 0, 0, 0.75);
+    border-radius: 24px;
+    border: 3px solid #AAA
+}
+
+#input {
+    border-radius: 12px;
+}
+
+#entry {
+    border-radius: 12px;
+    padding: 8px;
+}
+
+#entry:selected {
+    padding: 8px;
+}
+
+#outer-box {
+    padding: 8px;
+}
+
+#inner-box {
+    padding: 8px;
+}
