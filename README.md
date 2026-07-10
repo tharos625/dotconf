@@ -9,24 +9,13 @@ git clone https://github.com/tharos625/dotconf.git
 ```
 
 
-Color Schemes
-Vim
+### Vim Color Schemes
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="img/hacker.png" alt="hacker" width="400"><br>
-      <b>Hacker</b><br>
-      Colorscheme made by me.
-    </td>
 
-    <td align="center">
-      <img src="img/monokai.png" alt="monokai" width="400"><br>
-      <b>Monokai</b><br>
-      Colorscheme from: vimcolorschemes.com.
-    </td>
-  </tr>
-</table>
 
-![Captura](img/hacker.png)
-![Captura](img/monokai.png)
+| | |
+|:---:|:---:|
+| ![hacker](img/hacker.png) | ![monokai](img/monokai.png) |
+| **Hacker**<br>Colorscheme made by me. | **Monokai**<br>Colorscheme from: [vimcolorschemes.com](https://vimcolorschemes.com/r/ku1ik/vim-monokai). |
+
+
