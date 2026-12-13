@@ -10,6 +10,11 @@ opacity = 0.75
 
 
 
+[[keyboard.bindings]]
+key = "A"
+mods = "Control|Shift"
+action = "CreateNewWindow"
+
 
 # XTerm's default colors
 

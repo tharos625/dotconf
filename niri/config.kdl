@@ -16,6 +16,7 @@ workspace "chat" {
 }
 
 cursor {
+	xcursor-theme "Adwaita"
 	xcursor-size 32
 }
 
@@ -387,13 +388,8 @@ window-rule {
 window-rule {
     match title="Waterfox"
     open-maximized-to-edges true
-    focus-ring {
-        off
-    }
-    border {
-        off
-    }
 }
+
 
 window-rule {
     match title="Telegram"
@@ -491,11 +487,12 @@ binds {
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T hotkey-overlay-title="Open a Terminal: foot" { spawn "foot"; }
     Mod+Return hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
-    Mod+Y hotkey-overlay-title="Open File Manager: yazi" { spawn "foot" "-e" "/home/tharos/yazi/target/release/yazi" "%u"; }
+    Mod+Y hotkey-overlay-title="Open File Manager: yazi" { spawn "foot" "-a" "yazi" "-e" "yazi" "%u"; }
     Mod+P hotkey-overlay-title="Open File Manager: thunar" { spawn "thunar"; }
-    Mod+space hotkey-overlay-title="Run an Application: wofi" { spawn "wofi" "--show" "drun" "-I"; }
+    ///Mod+space hotkey-overlay-title="Run an Application: wofi" { spawn "wofi" "--show" "drun" "-I"; }
 
-    //Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Mod+Space hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
     // Cambio de salida de audio by tharos

@@ -1,8 +1,32 @@
 # dotconf
-## Config files Debian/GNU Linux
+## Debian/GNU Linux
+
+### Archivos de configuración de: 
+* niri
+* waybar
+* fuzzel
+* foot
+* alacritty
+* vim
+
+### Fuentes (Nerd Fonts):
+* CaskaydiaCove Nerd Font
+* Inconsolata Nerd Font
+* SauceCodePro Nerd Font
+* DepartureMono Nerd Font
+* JetBrainsMono Nerd Font
+* FiraCode Nerd Font
+* Mononoki Nerd Font
+
 
 ### niri wm
 ![Captura](img/screenshot.png)
+
+Install
+
+
+
+
 
 ```text
 git clone https://github.com/tharos625/dotconf.git
